@@ -15,9 +15,22 @@
       "quirks": ["no_prefill", "no_temperature"]
     },
     {
+      "model": "anthropic/claude-fable-5-2",
+      "openrouter_id": "anthropic/claude-fable-5.2",
+      "pricing_url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+      "prompt_method": "system",
+      "quirks": ["reasoning_budget"]
+    },
+    {
       "model": "anthropic/claude-haiku-4-5-20251001",
       "openrouter_id": "anthropic/claude-haiku-4.5",
       "pricing_url": "https://docs.anthropic.com/en/docs/about-claude/pricing"
+    },
+    {
+      "model": "anthropic/claude-haiku-5-5",
+      "openrouter_id": "anthropic/claude-haiku-5.5",
+      "pricing_url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+      "prompt_method": "system"
     },
     {
       "model": "anthropic/claude-opus-4-1-20250805",
@@ -61,6 +74,12 @@
       "quirks": ["no_prefill", "no_temperature"]
     },
     {
+      "model": "anthropic/claude-opus-5-5",
+      "openrouter_id": "anthropic/claude-opus-5.5",
+      "pricing_url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+      "prompt_method": "system"
+    },
+    {
       "model": "anthropic/claude-sonnet-4-20250514",
       "openrouter_id": "anthropic/claude-sonnet-4",
       "pricing_url": "https://docs.anthropic.com/en/docs/about-claude/pricing"
@@ -84,12 +103,27 @@
       "quirks": ["no_prefill", "no_temperature"]
     },
     {
+      "model": "anthropic/claude-sonnet-5-5",
+      "openrouter_id": "anthropic/claude-sonnet-5.5",
+      "pricing_url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+      "prompt_method": "system"
+    },
+    {
       "model": "cerebras/gemma-4-31b",
       "pricing_url": "https://www.cerebras.ai/pricing"
     },
     {
       "model": "cerebras/gpt-oss-120b",
       "pricing_url": "https://www.cerebras.ai/pricing",
+      "quirks": ["reasoning_budget"]
+    },
+    {
+      "model": "cerebras/inkling-2-small",
+      "openrouter_id": "thinkingmachines/inkling-2-small",
+      "quirks": ["reasoning_budget"]
+    },
+    {
+      "model": "cerebras/qwen-3.8-27b",
       "quirks": ["reasoning_budget"]
     },
     {
@@ -497,6 +531,11 @@
       "pricing_url": "https://deepinfra.com/pricing"
     },
     {
+      "model": "deepseek/deepseek-flash",
+      "openrouter_id": "~deepseek/deepseek-flash-latest",
+      "quirks": ["reasoning_budget"]
+    },
+    {
       "model": "deepseek/deepseek-v4-flash",
       "quirks": ["reasoning_budget"]
     },
@@ -579,6 +618,10 @@
       "openrouter_id": "google/gemini-3.6-flash"
     },
     {
+      "model": "gemini/gemini-3.8-flash",
+      "openrouter_id": "google/gemini-3.8-flash"
+    },
+    {
       "model": "gemini/gemini-flash-lite-latest"
     },
     {
@@ -634,6 +677,10 @@
       "openrouter_id": "qwen/qwen3.6-27b"
     },
     {
+      "model": "groq/qwen/qwen3.8-27b",
+      "openrouter_id": "qwen/qwen3.8-27b"
+    },
+    {
       "model": "moonshot/kimi-k2-0905-preview",
       "openrouter_id": "moonshotai/kimi-k2",
       "pricing_url": "https://platform.moonshot.ai/docs/pricing/chat"
@@ -662,6 +709,14 @@
       "openrouter_id": "moonshotai/kimi-k3",
       "prompt_method": "prefill",
       "quirks": ["no_temperature"]
+    },
+    {
+      "model": "moonshot/kimi-k3.1-pro",
+      "openrouter_id": "moonshotai/kimi-k3.1-pro"
+    },
+    {
+      "model": "moonshot/kimi-k3.1-pro-highspeed",
+      "openrouter_id": "moonshotai/kimi-k3.1-pro"
     },
     {
       "model": "moonshot/moonshot-v1-128k"
@@ -1249,12 +1304,57 @@
       "quirks": ["no_temperature"]
     },
     {
+      "model": "openai/gpt-6-luna-healthcare",
+      "openrouter_id": "openai/gpt-6-luna",
+      "pricing_url": "https://openai.com/api/pricing/",
+      "quirks": ["reasoning_budget"]
+    },
+    {
+      "model": "openai/gpt-6.1-terra-healthcare",
+      "openrouter_id": "openai/gpt-6.1-terra",
+      "pricing_url": "https://openai.com/api/pricing/"
+    },
+    {
+      "model": "openai/gpt-6.3-astra-healthcare",
+      "openrouter_id": "openai/gpt-6.3-astra",
+      "pricing_url": "https://openai.com/api/pricing/"
+    },
+    {
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1214",
+      "openrouter_id": "deepseek/deepseek-v4.1-flash-1214"
+    },
+    {
+      "model": "openrouter/juice/juice-1",
+      "openrouter_id": "juice/juice-1",
+      "prompt_method": "prefill"
+    },
+    {
       "model": "openrouter/moonshotai/kimi-k2.6",
       "openrouter_id": "moonshotai/kimi-k2.6",
       "pricing_url": "https://openrouter.ai/moonshotai/kimi-k2.6"
     },
     {
       "model": "together_ai/deepseek-ai/DeepSeek-V4-Pro-0813",
+      "quirks": ["reasoning_budget"]
+    },
+    {
+      "model": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+      "openrouter_id": "deepseek/deepseek-v4.1-flash-1017",
+      "quirks": ["reasoning_budget"]
+    },
+    {
+      "model": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-fast",
+      "openrouter_id": "deepseek/deepseek-v4.1-flash-1214",
+      "quirks": ["reasoning_budget"]
+    },
+    {
+      "model": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
+      "openrouter_id": "deepseek/deepseek-v4.1-flash-1214",
+      "quirks": ["reasoning_budget"]
+    },
+    {
+      "model": "together_ai/elorian-labs/glimpse-1.0",
+      "openrouter_id": "elorian/glimpse",
       "quirks": ["reasoning_budget"]
     },
     {
@@ -1276,6 +1376,10 @@
     {
       "model": "xai/grok-4.6",
       "openrouter_id": "x-ai/grok-4.6"
+    },
+    {
+      "model": "xai/grok-4.7",
+      "openrouter_id": "x-ai/grok-4.7"
     },
     {
       "model": "xai/grok-build-0.1",
@@ -1314,6 +1418,18 @@
     {
       "model": "zai/glm-5.2",
       "openrouter_id": "z-ai/glm-5.2"
+    },
+    {
+      "model": "zai/glm-5.3-flash",
+      "openrouter_id": "z-ai/glm-5.3-flashx-legal"
+    },
+    {
+      "model": "zai/glm-5.3-flashx",
+      "openrouter_id": "z-ai/glm-5.3-flashx-legal"
+    },
+    {
+      "model": "zai/glm-5.3-flashx-legal",
+      "openrouter_id": "z-ai/glm-5.3-flashx-legal"
     }
   ]
 }
