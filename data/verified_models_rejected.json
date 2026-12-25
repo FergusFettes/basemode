@@ -1,6 +1,66 @@
 {
   "models": [
     {
+      "model": "deepinfra/BAAI/bge-base-en-v1.5",
+      "reason": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-base-en-v1.5` does not exist",
+      "attempted_strategies": {
+        "system": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-base-en-v1.5` does not exist",
+        "prefill": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-base-en-v1.5` does not exist",
+        "few_shot": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-base-en-v1.5` does not exist"
+      },
+      "checked_at_utc": "2026-12-25T09:52:56.921558+00:00"
+    },
+    {
+      "model": "deepinfra/BAAI/bge-en-icl",
+      "reason": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-en-icl` does not exist",
+      "attempted_strategies": {
+        "system": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-en-icl` does not exist",
+        "prefill": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-en-icl` does not exist",
+        "few_shot": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-en-icl` does not exist"
+      },
+      "checked_at_utc": "2026-12-25T09:52:57.102013+00:00"
+    },
+    {
+      "model": "deepinfra/BAAI/bge-large-en-v1.5",
+      "reason": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-large-en-v1.5` does not exist",
+      "attempted_strategies": {
+        "system": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-large-en-v1.5` does not exist",
+        "prefill": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-large-en-v1.5` does not exist",
+        "few_shot": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-large-en-v1.5` does not exist"
+      },
+      "checked_at_utc": "2026-12-25T09:52:57.291843+00:00"
+    },
+    {
+      "model": "deepinfra/BAAI/bge-m3",
+      "reason": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-m3` does not exist",
+      "attempted_strategies": {
+        "system": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-m3` does not exist",
+        "prefill": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-m3` does not exist",
+        "few_shot": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-m3` does not exist"
+      },
+      "checked_at_utc": "2026-12-25T09:52:57.464250+00:00"
+    },
+    {
+      "model": "deepinfra/BAAI/bge-m3-multi",
+      "reason": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-m3-multi` does not exist",
+      "attempted_strategies": {
+        "system": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-m3-multi` does not exist",
+        "prefill": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-m3-multi` does not exist",
+        "few_shot": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-m3-multi` does not exist"
+      },
+      "checked_at_utc": "2026-12-25T09:52:57.640811+00:00"
+    },
+    {
+      "model": "deepinfra/BAAI/bge-m3-multi-8k",
+      "reason": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-m3-multi-8k` does not exist",
+      "attempted_strategies": {
+        "system": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-m3-multi-8k` does not exist",
+        "prefill": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-m3-multi-8k` does not exist",
+        "few_shot": "NotFoundError: litellm.NotFoundError: DeepinfraException - The model `BAAI/bge-m3-multi-8k` does not exist"
+      },
+      "checked_at_utc": "2026-12-25T09:52:57.807651+00:00"
+    },
+    {
       "model": "gemini/antigravity-preview-05-2026",
       "reason": "BadRequestError: litellm.BadRequestError: Vertex_ai_betaException BadRequestError - b'{\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"This model only supports Interactions API.\",\\n    \"status\": \"INVALID_ARGUMENT\"\\n  }\\n}\\n'",
       "attempted_strategies": {
@@ -151,6 +211,16 @@
       "checked_at_utc": "2026-08-22T12:11:24.937081+00:00"
     },
     {
+      "model": "gemini/gemini-3.5-transcribe",
+      "reason": "empty: ''",
+      "attempted_strategies": {
+        "system": "empty: ''",
+        "prefill": "BadRequestError: litellm.BadRequestError: Vertex_ai_betaException BadRequestError - b'{\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"Multiturn chat is not enabled for this model\",\\n    \"status\": \"INVALID_ARGUMENT\"\\n  }\\n}\\n'",
+        "few_shot": "empty: ''"
+      },
+      "checked_at_utc": "2026-12-25T09:53:00.632764+00:00"
+    },
+    {
       "model": "gemini/gemini-3.7-flash",
       "reason": "empty continuation",
       "attempted_strategies": {
@@ -159,6 +229,36 @@
         "few_shot": "empty continuation"
       },
       "checked_at_utc": "2026-08-22T12:11:27.970038+00:00"
+    },
+    {
+      "model": "gemini/gemini-3.8-flash-lite-tts",
+      "reason": "empty: ''",
+      "attempted_strategies": {
+        "system": "empty: ''",
+        "prefill": "BadRequestError: litellm.BadRequestError: Vertex_ai_betaException BadRequestError - b'{\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"Multiturn chat is not enabled for this model\",\\n    \"status\": \"INVALID_ARGUMENT\"\\n  }\\n}\\n'",
+        "few_shot": "empty: ''"
+      },
+      "checked_at_utc": "2026-12-25T09:53:14.791937+00:00"
+    },
+    {
+      "model": "gemini/gemini-3.8-flash-tts",
+      "reason": "empty: ''",
+      "attempted_strategies": {
+        "system": "empty: ''",
+        "prefill": "BadRequestError: litellm.BadRequestError: Vertex_ai_betaException BadRequestError - b'{\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"Multiturn chat is not enabled for this model\",\\n    \"status\": \"INVALID_ARGUMENT\"\\n  }\\n}\\n'",
+        "few_shot": "empty: ''"
+      },
+      "checked_at_utc": "2026-12-25T09:53:34.448289+00:00"
+    },
+    {
+      "model": "gemini/gemini-4-argon",
+      "reason": "NotFoundError: litellm.NotFoundError: Vertex_ai_betaException - b'{\\n  \"error\": {\\n    \"code\": 404,\\n    \"message\": \"This model models/gemini-4-argon is no longer available to new users. Please update your code to use models/gemini-4-carbon for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\\n    \"status\": \"NOT_FOUND\"\\n  }\\n}\\n'",
+      "attempted_strategies": {
+        "system": "NotFoundError: litellm.NotFoundError: Vertex_ai_betaException - b'{\\n  \"error\": {\\n    \"code\": 404,\\n    \"message\": \"This model models/gemini-4-argon is no longer available to new users. Please update your code to use models/gemini-4-carbon for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\\n    \"status\": \"NOT_FOUND\"\\n  }\\n}\\n'",
+        "prefill": "NotFoundError: litellm.NotFoundError: Vertex_ai_betaException - b'{\\n  \"error\": {\\n    \"code\": 404,\\n    \"message\": \"This model models/gemini-4-argon is no longer available to new users. Please update your code to use models/gemini-4-carbon for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\\n    \"status\": \"NOT_FOUND\"\\n  }\\n}\\n'",
+        "few_shot": "NotFoundError: litellm.NotFoundError: Vertex_ai_betaException - b'{\\n  \"error\": {\\n    \"code\": 404,\\n    \"message\": \"This model models/gemini-4-argon is no longer available to new users. Please update your code to use models/gemini-4-carbon for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\\n    \"status\": \"NOT_FOUND\"\\n  }\\n}\\n'"
+      },
+      "checked_at_utc": "2026-12-25T09:53:34.716078+00:00"
     },
     {
       "model": "gemini/gemini-embedding-001",
@@ -359,6 +459,66 @@
         "few_shot": "BadRequestError: litellm.BadRequestError: GroqException - {\"error\":{\"message\":\"The model `whisper-large-v3-turbo` does not support chat completions\",\"type\":\"invalid_request_error\"}}\n"
       },
       "checked_at_utc": "2026-08-22T12:11:49.786119+00:00"
+    },
+    {
+      "model": "novita/deepseek/deepseek-v4.1-flash-1214",
+      "reason": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key",
+      "attempted_strategies": {
+        "system": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key",
+        "prefill": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key",
+        "few_shot": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key"
+      },
+      "checked_at_utc": "2026-12-25T09:53:47.981513+00:00"
+    },
+    {
+      "model": "novita/qwen/qwen3-vl-plus",
+      "reason": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key",
+      "attempted_strategies": {
+        "system": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key",
+        "prefill": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key",
+        "few_shot": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key"
+      },
+      "checked_at_utc": "2026-12-25T09:53:48.972116+00:00"
+    },
+    {
+      "model": "novita/qwen/qwen4-35b-a3b",
+      "reason": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key",
+      "attempted_strategies": {
+        "system": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key",
+        "prefill": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key",
+        "few_shot": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key"
+      },
+      "checked_at_utc": "2026-12-25T09:53:48.179425+00:00"
+    },
+    {
+      "model": "novita/stepfun/step-5",
+      "reason": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key",
+      "attempted_strategies": {
+        "system": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key",
+        "prefill": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key",
+        "few_shot": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key"
+      },
+      "checked_at_utc": "2026-12-25T09:53:48.378525+00:00"
+    },
+    {
+      "model": "novita/zai-org/glm-5.3-flash-z-ai",
+      "reason": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key",
+      "attempted_strategies": {
+        "system": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key",
+        "prefill": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key",
+        "few_shot": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key"
+      },
+      "checked_at_utc": "2026-12-25T09:53:48.575279+00:00"
+    },
+    {
+      "model": "novita/zai-org/glm-5.4",
+      "reason": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key",
+      "attempted_strategies": {
+        "system": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key",
+        "prefill": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key",
+        "few_shot": "AuthenticationError: litellm.AuthenticationError: AuthenticationError: NovitaException - failed to authenticate API key"
+      },
+      "checked_at_utc": "2026-12-25T09:53:48.773630+00:00"
     },
     {
       "model": "openai/babbage-002",
@@ -621,6 +781,36 @@
       "checked_at_utc": "2026-08-11T19:23:29.578311+00:00"
     },
     {
+      "model": "openai/gpt-6.3-astra",
+      "reason": "BadRequestError: litellm.BadRequestError: OpenAIException - Unsupported parameter: 'max_tokens' is not supported with this model. Use 'max_completion_tokens' instead.",
+      "attempted_strategies": {
+        "system": "BadRequestError: litellm.BadRequestError: OpenAIException - Unsupported parameter: 'max_tokens' is not supported with this model. Use 'max_completion_tokens' instead.",
+        "prefill": "BadRequestError: litellm.BadRequestError: OpenAIException - Unsupported parameter: 'max_tokens' is not supported with this model. Use 'max_completion_tokens' instead.",
+        "few_shot": "BadRequestError: litellm.BadRequestError: OpenAIException - Unsupported parameter: 'max_tokens' is not supported with this model. Use 'max_completion_tokens' instead."
+      },
+      "checked_at_utc": "2026-12-25T09:53:56.781510+00:00"
+    },
+    {
+      "model": "openai/gpt-live-1.1",
+      "reason": "BadRequestError: litellm.BadRequestError: OpenAIException - This is not a chat model and thus not supported in the v1/chat/completions endpoint. Did you mean to use v1/completions?",
+      "attempted_strategies": {
+        "system": "BadRequestError: litellm.BadRequestError: OpenAIException - This is not a chat model and thus not supported in the v1/chat/completions endpoint. Did you mean to use v1/completions?",
+        "prefill": "BadRequestError: litellm.BadRequestError: OpenAIException - This is not a chat model and thus not supported in the v1/chat/completions endpoint. Did you mean to use v1/completions?",
+        "few_shot": "BadRequestError: litellm.BadRequestError: OpenAIException - This is not a chat model and thus not supported in the v1/chat/completions endpoint. Did you mean to use v1/completions?"
+      },
+      "checked_at_utc": "2026-12-25T09:54:01.402260+00:00"
+    },
+    {
+      "model": "openai/gpt-live-1.2",
+      "reason": "BadRequestError: litellm.BadRequestError: OpenAIException - No available capacity was found for the model",
+      "attempted_strategies": {
+        "system": "BadRequestError: litellm.BadRequestError: OpenAIException - No available capacity was found for the model",
+        "prefill": "BadRequestError: litellm.BadRequestError: OpenAIException - No available capacity was found for the model",
+        "few_shot": "BadRequestError: litellm.BadRequestError: OpenAIException - No available capacity was found for the model"
+      },
+      "checked_at_utc": "2026-12-25T09:53:56.020064+00:00"
+    },
+    {
       "model": "openai/o1",
       "reason": "empty continuation",
       "attempted_strategies": {
@@ -781,6 +971,26 @@
       "checked_at_utc": "2026-09-04T07:42:40.672068+00:00"
     },
     {
+      "model": "openrouter/anthropic/claude-opus-5.6:batch",
+      "reason": "NotFoundError: litellm.NotFoundError: NotFoundError: OpenrouterException - {\"error\":{\"message\":\"anthropic/claude-opus-5.6:batch cannot be used with the chat/completions endpoint (adapter AnthropicBatchAdapter).\",\"code\":404},\"user_id\":\"user_2Y8ETwhFoXajBsFaFVMgjQEbhAI\"}",
+      "attempted_strategies": {
+        "prefill": "NotFoundError: litellm.NotFoundError: NotFoundError: OpenrouterException - {\"error\":{\"message\":\"anthropic/claude-opus-5.6:batch cannot be used with the chat/completions endpoint (adapter AnthropicBatchAdapter).\",\"code\":404},\"user_id\":\"user_2Y8ETwhFoXajBsFaFVMgjQEbhAI\"}",
+        "system": "NotFoundError: litellm.NotFoundError: NotFoundError: OpenrouterException - {\"error\":{\"message\":\"anthropic/claude-opus-5.6:batch cannot be used with the chat/completions endpoint (adapter AnthropicBatchAdapter).\",\"code\":404},\"user_id\":\"user_2Y8ETwhFoXajBsFaFVMgjQEbhAI\"}",
+        "few_shot": "NotFoundError: litellm.NotFoundError: NotFoundError: OpenrouterException - {\"error\":{\"message\":\"anthropic/claude-opus-5.6:batch cannot be used with the chat/completions endpoint (adapter AnthropicBatchAdapter).\",\"code\":404},\"user_id\":\"user_2Y8ETwhFoXajBsFaFVMgjQEbhAI\"}"
+      },
+      "checked_at_utc": "2026-12-25T09:54:07.708492+00:00"
+    },
+    {
+      "model": "openrouter/anthropic/claude-sonnet-5.6:batch",
+      "reason": "NotFoundError: litellm.NotFoundError: NotFoundError: OpenrouterException - {\"error\":{\"message\":\"anthropic/claude-sonnet-5.6:batch cannot be used with the chat/completions endpoint (adapter AnthropicBatchAdapter).\",\"code\":404},\"user_id\":\"user_2Y8ETwhFoXajBsFaFVMgjQEbhAI\"}",
+      "attempted_strategies": {
+        "prefill": "NotFoundError: litellm.NotFoundError: NotFoundError: OpenrouterException - {\"error\":{\"message\":\"anthropic/claude-sonnet-5.6:batch cannot be used with the chat/completions endpoint (adapter AnthropicBatchAdapter).\",\"code\":404},\"user_id\":\"user_2Y8ETwhFoXajBsFaFVMgjQEbhAI\"}",
+        "system": "NotFoundError: litellm.NotFoundError: NotFoundError: OpenrouterException - {\"error\":{\"message\":\"anthropic/claude-sonnet-5.6:batch cannot be used with the chat/completions endpoint (adapter AnthropicBatchAdapter).\",\"code\":404},\"user_id\":\"user_2Y8ETwhFoXajBsFaFVMgjQEbhAI\"}",
+        "few_shot": "NotFoundError: litellm.NotFoundError: NotFoundError: OpenrouterException - {\"error\":{\"message\":\"anthropic/claude-sonnet-5.6:batch cannot be used with the chat/completions endpoint (adapter AnthropicBatchAdapter).\",\"code\":404},\"user_id\":\"user_2Y8ETwhFoXajBsFaFVMgjQEbhAI\"}"
+      },
+      "checked_at_utc": "2026-12-25T09:54:09.062054+00:00"
+    },
+    {
       "model": "openrouter/deepseek/deepseek-v4-flash-vision-exp",
       "reason": "NotFoundError: litellm.NotFoundError: NotFoundError: OpenrouterException - {\"error\":{\"message\":\"No endpoints available matching your guardrail restrictions and data policy. Configure: https://openrouter.ai/settings/privacy\",\"code\":404}}",
       "attempted_strategies": {
@@ -841,6 +1051,16 @@
       "checked_at_utc": "2026-09-04T07:42:40.448921+00:00"
     },
     {
+      "model": "openrouter/openai/gpt-6.2-cyber",
+      "reason": "NotFoundError: litellm.NotFoundError: NotFoundError: OpenrouterException - {\"error\":{\"message\":\"No endpoints found for openai/gpt-6.2-cyber. Every candidate endpoint was removed during routing: Add BYOK Endpoints removed openai (the OpenAI endpoint is BYOK-only and you have no OpenAI key that can serve openai/gpt-6.2-cyber-20261221).\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":1},{\"step\":\"Add BYOK Endpoints\",\"endpoint_count\":0,\"reason\":\"the OpenAI endpoint is BYOK-only and you have no OpenAI key that can serve openai/gpt-6.2-cyber-20261221\"}],\"failed_routing_step\":\"Add BYOK Endpoints\"}},\"user_id\":\"user_2Y8ETwhFoXajBsFaFVMgjQEbhAI\"}",
+      "attempted_strategies": {
+        "system": "NotFoundError: litellm.NotFoundError: NotFoundError: OpenrouterException - {\"error\":{\"message\":\"No endpoints found for openai/gpt-6.2-cyber. Every candidate endpoint was removed during routing: Add BYOK Endpoints removed openai (the OpenAI endpoint is BYOK-only and you have no OpenAI key that can serve openai/gpt-6.2-cyber-20261221).\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":1},{\"step\":\"Add BYOK Endpoints\",\"endpoint_count\":0,\"reason\":\"the OpenAI endpoint is BYOK-only and you have no OpenAI key that can serve openai/gpt-6.2-cyber-20261221\"}],\"failed_routing_step\":\"Add BYOK Endpoints\"}},\"user_id\":\"user_2Y8ETwhFoXajBsFaFVMgjQEbhAI\"}",
+        "prefill": "NotFoundError: litellm.NotFoundError: NotFoundError: OpenrouterException - {\"error\":{\"message\":\"No endpoints found for openai/gpt-6.2-cyber. Every candidate endpoint was removed during routing: Add BYOK Endpoints removed openai (the OpenAI endpoint is BYOK-only and you have no OpenAI key that can serve openai/gpt-6.2-cyber-20261221).\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":1},{\"step\":\"Add BYOK Endpoints\",\"endpoint_count\":0,\"reason\":\"the OpenAI endpoint is BYOK-only and you have no OpenAI key that can serve openai/gpt-6.2-cyber-20261221\"}],\"failed_routing_step\":\"Add BYOK Endpoints\"}},\"user_id\":\"user_2Y8ETwhFoXajBsFaFVMgjQEbhAI\"}",
+        "few_shot": "NotFoundError: litellm.NotFoundError: NotFoundError: OpenrouterException - {\"error\":{\"message\":\"No endpoints found for openai/gpt-6.2-cyber. Every candidate endpoint was removed during routing: Add BYOK Endpoints removed openai (the OpenAI endpoint is BYOK-only and you have no OpenAI key that can serve openai/gpt-6.2-cyber-20261221).\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":1},{\"step\":\"Add BYOK Endpoints\",\"endpoint_count\":0,\"reason\":\"the OpenAI endpoint is BYOK-only and you have no OpenAI key that can serve openai/gpt-6.2-cyber-20261221\"}],\"failed_routing_step\":\"Add BYOK Endpoints\"}},\"user_id\":\"user_2Y8ETwhFoXajBsFaFVMgjQEbhAI\"}"
+      },
+      "checked_at_utc": "2026-12-25T09:54:09.282119+00:00"
+    },
+    {
       "model": "openrouter/stealth/ox-alpha",
       "reason": "empty continuation",
       "attempted_strategies": {
@@ -869,6 +1089,26 @@
         "few_shot": "BadRequestError: litellm.BadRequestError: Together_aiException - Unable to access non-serverless model MiniMaxAI/MiniMax-M2.7. Please visit https://api.together.ai/models/MiniMaxAI/MiniMax-M2.7 to create and start a new dedicated endpoint for the model."
       },
       "checked_at_utc": "2026-08-22T12:06:48.302999+00:00"
+    },
+    {
+      "model": "together_ai/nvidia/nemotron-3-asr-streaming-0.6b",
+      "reason": "BadRequestError: litellm.BadRequestError: Together_aiException - 404: Not Found",
+      "attempted_strategies": {
+        "system": "BadRequestError: litellm.BadRequestError: Together_aiException - 404: Not Found",
+        "prefill": "BadRequestError: litellm.BadRequestError: Together_aiException - 404: Not Found",
+        "few_shot": "BadRequestError: litellm.BadRequestError: Together_aiException - 404: Not Found"
+      },
+      "checked_at_utc": "2026-12-25T09:54:15.488544+00:00"
+    },
+    {
+      "model": "together_ai/nvidia/nemotron-3.5-asr-streaming-0.6b",
+      "reason": "BadRequestError: litellm.BadRequestError: Together_aiException - 404: Not Found",
+      "attempted_strategies": {
+        "system": "BadRequestError: litellm.BadRequestError: Together_aiException - 404: Not Found",
+        "prefill": "BadRequestError: litellm.BadRequestError: Together_aiException - 404: Not Found",
+        "few_shot": "BadRequestError: litellm.BadRequestError: Together_aiException - 404: Not Found"
+      },
+      "checked_at_utc": "2026-12-25T09:54:15.943089+00:00"
     },
     {
       "model": "xai/grok-4.20-multi-agent-0309",
@@ -931,6 +1171,16 @@
       "checked_at_utc": "2026-08-22T12:18:05.170513+00:00"
     },
     {
+      "model": "xai/grok-imagine-video-1.5-lite",
+      "reason": "BadRequestError: litellm.BadRequestError: XaiException - {\"code\":\"invalid-argument\",\"error\":\"The model grok-imagine-video-1.5-lite is a video model and is therefore not available on this endpoint. Please use a compatible endpoint such as https://api.x.ai/v1/videos/generations. For more information, see https://docs.x.ai/docs/api-reference#video-generation\"}",
+      "attempted_strategies": {
+        "system": "BadRequestError: litellm.BadRequestError: XaiException - {\"code\":\"invalid-argument\",\"error\":\"The model grok-imagine-video-1.5-lite is a video model and is therefore not available on this endpoint. Please use a compatible endpoint such as https://api.x.ai/v1/videos/generations. For more information, see https://docs.x.ai/docs/api-reference#video-generation\"}",
+        "prefill": "BadRequestError: litellm.BadRequestError: XaiException - {\"code\":\"invalid-argument\",\"error\":\"The model grok-imagine-video-1.5-lite is a video model and is therefore not available on this endpoint. Please use a compatible endpoint such as https://api.x.ai/v1/videos/generations. For more information, see https://docs.x.ai/docs/api-reference#video-generation\"}",
+        "few_shot": "BadRequestError: litellm.BadRequestError: XaiException - {\"code\":\"invalid-argument\",\"error\":\"The model grok-imagine-video-1.5-lite is a video model and is therefore not available on this endpoint. Please use a compatible endpoint such as https://api.x.ai/v1/videos/generations. For more information, see https://docs.x.ai/docs/api-reference#video-generation\"}"
+      },
+      "checked_at_utc": "2026-12-25T09:54:23.110936+00:00"
+    },
+    {
       "model": "zai/glm-5.3",
       "reason": "BadRequestError: litellm.BadRequestError: ZaiException - This model always engages in thinking and cannot be disabled; please use low, high, or max",
       "attempted_strategies": {
@@ -939,6 +1189,16 @@
         "few_shot": "BadRequestError: litellm.BadRequestError: ZaiException - This model always engages in thinking and cannot be disabled; please use low, high, or max"
       },
       "checked_at_utc": "2026-08-22T12:07:00.756871+00:00"
+    },
+    {
+      "model": "zai/glm-5.4",
+      "reason": "BadRequestError: litellm.BadRequestError: ZaiException - This model always engages in thinking and cannot be disabled; please use low, high, or max",
+      "attempted_strategies": {
+        "system": "BadRequestError: litellm.BadRequestError: ZaiException - This model always engages in thinking and cannot be disabled; please use low, high, or max",
+        "prefill": "BadRequestError: litellm.BadRequestError: ZaiException - This model always engages in thinking and cannot be disabled; please use low, high, or max",
+        "few_shot": "BadRequestError: litellm.BadRequestError: ZaiException - This model always engages in thinking and cannot be disabled; please use low, high, or max"
+      },
+      "checked_at_utc": "2026-12-25T09:54:24.137410+00:00"
     }
   ]
 }
